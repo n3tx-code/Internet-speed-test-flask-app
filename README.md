@@ -8,7 +8,8 @@ of this data in some charts.
 1. Clone the repository
 2. Install the requirements with `pip install -r requirements.txt`
 3. Run `flask --app flaskr init-db` to initialize the database
-4. Finally, run `flask run` to run the app
+4. Run `speedtest --accept-license` and `speedtest --accept-gdpr` to accept the license and gdpr terms
+5. Finally, run `flask run` to run the app
 
 ## Usage
 
